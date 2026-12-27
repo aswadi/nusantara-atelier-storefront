@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Gayo Highland Honey Arabica - Specifications">
+  <rect width="600" height="600" rx="32" fill="#F4DFC8"/>
+  <rect x="48" y="48" width="504" height="504" rx="24" fill="#FFFFFF" stroke="#C86D3B" stroke-opacity="0.35" stroke-width="2.5"/>
+  <rect x="84" y="92" width="128" height="34" rx="17" fill="#C86D3B"/>
+  <text x="148" y="115" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">NA-CF-101</text>
+  <text x="84" y="178" fill="#3A2318" font-family="Georgia, serif" font-size="27" font-weight="700">Gayo Highland Honey Arabica</text>
+  <line x1="84" y1="210" x2="516" y2="210" stroke="#3A2318" stroke-opacity="0.14" stroke-width="2"/>
+  <circle cx="106" cy="268" r="10" fill="#C86D3B"/>
+  <text x="132" y="275" fill="#3A2318" font-family="system-ui, sans-serif" font-size="21" font-weight="500">Process: Yellow Honey</text>
+  <circle cx="106" cy="336" r="10" fill="#C86D3B"/>
+  <text x="132" y="343" fill="#3A2318" font-family="system-ui, sans-serif" font-size="21" font-weight="500">Roast: Medium-Light</text>
+  <circle cx="106" cy="404" r="10" fill="#C86D3B"/>
+  <text x="132" y="411" fill="#3A2318" font-family="system-ui, sans-serif" font-size="21" font-weight="500">Elevation: 1,550 masl</text>
+  <rect x="84" y="462" width="432" height="52" rx="14" fill="#F4DFC8"/>
+  <text x="300" y="494" text-anchor="middle" fill="#3A2318" font-family="system-ui, sans-serif" font-size="16" font-weight="600">NUSANTARA ATELIER · QUALITY VERIFIED LOT</text>
+</svg>

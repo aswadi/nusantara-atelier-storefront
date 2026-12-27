@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Ruby Roselle, Lemongrass &amp; Ginger Tisane - Craft Detail">
+  <rect width="600" height="600" rx="32" fill="#381218"/>
+  <circle cx="300" cy="310" r="190" fill="#B83A4B" fill-opacity="0.24"/>
+  <circle cx="300" cy="310" r="144" fill="#FADCE0"/>
+  <circle cx="300" cy="310" r="118" fill="#B83A4B"/>
+  <circle cx="272" cy="282" r="46" fill="#FADCE0" fill-opacity="0.22"/>
+  <!-- Concentric pour ripples -->
+  <circle cx="300" cy="310" r="82" fill="none" stroke="#FADCE0" stroke-opacity="0.45" stroke-width="3"/>
+  <circle cx="300" cy="310" r="48" fill="none" stroke="#FADCE0" stroke-opacity="0.65" stroke-width="3"/>
+  <path d="M300 72 L300 296" stroke="#FADCE0" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 0"/>
+  <text x="44" y="64" fill="#FADCE0" fill-opacity="0.75" font-family="system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="2">NA-TE-302 · EXTRACTION &amp; TEXTURE</text>
+  <text x="300" y="546" text-anchor="middle" fill="#FADCE0" font-family="Georgia, serif" font-size="22">Ruby Roselle, Lemongrass &amp; Ginger Tisane</text>
+</svg>

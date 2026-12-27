@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="600 ml Precision Gooseneck Kettle with Lid Thermometer - Studio View">
+  <defs>
+    <radialGradient id="g1-gooseneck-pour-kettle" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DAE4F2"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" rx="32" fill="url(#g1-gooseneck-pour-kettle)"/>
+  <circle cx="300" cy="290" r="210" fill="#3D5A80" fill-opacity="0.09"/>
+  
+    <!-- Precision Gooseneck Kettle with Analog Thermometer -->
+    <ellipse cx="300" cy="486" rx="165" ry="20" fill="#172333" fill-opacity="0.18"/>
+    <!-- Gooseneck spout -->
+    <path d="M214 395 C140 390 146 235 102 212" fill="none" stroke="#172333" stroke-width="18" stroke-linecap="round"/>
+    <!-- Kettle conical body -->
+    <path d="M222 218 L378 218 L412 456 C414 470 402 478 386 478 L214 478 C198 478 186 470 188 456 Z" fill="#3D5A80"/>
+    <path d="M230 218 L256 218 L234 476 L204 476 Z" fill="#DAE4F2" fill-opacity="0.18"/>
+    <!-- Lid + thermometer dial -->
+    <rect x="232" y="196" width="136" height="22" rx="8" fill="#172333"/>
+    <circle cx="300" cy="172" r="24" fill="#DAE4F2" stroke="#172333" stroke-width="6"/>
+    <line x1="300" y1="172" x2="312" y2="158" stroke="#C84B31" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Angled walnut counter-balanced handle -->
+    <path d="M382 246 L464 274 L444 404 L398 392" fill="none" stroke="#6E472B" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"/>
+    
+  <text x="44" y="62" fill="#172333" fill-opacity="0.55" font-family="system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="2">NA-GR-401 · STUDIO VIEW</text>
+</svg>

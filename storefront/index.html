@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nusantara Atelier — Kopi Spesialti Sangrai Segar, Keramik Kriya Tangan &amp; Teh Botani Nusantara</title>
+  <meta name="description" content="Pilih varian ukuran, gilingan, atau glasir keramik favorit Anda. Pesanan langsung terformat rapi ke WhatsApp penjual tanpa perlu membuat akun.">
+  <meta name="theme-color" content="#A94E1D">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="canonical" href="https://nusantara-atelier.example/">
+
+  <!-- Open Graph & Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nusantara Atelier">
+  <meta property="og:title" content="Nusantara Atelier — Small-Batch Specialty Coffee, Ceramics &amp; Botanical Teas">
+  <meta property="og:description" content="Modern trilingual (ID/EN/KO) artisan storefront with instant WhatsApp checkout, multi-variant pricing, and offline PWA support.">
+  <meta property="og:image" content="assets/og-banner.svg">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ko_KR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nusantara Atelier — Origin-to-Cup Craft Goods">
+  <meta name="twitter:description" content="Small-batch specialty coffee, hand-thrown stoneware ceramics, and botanical teas with direct WhatsApp checkout.">
+  <meta name="twitter:image" content="assets/og-banner.svg">
+
+  <!-- Prevent Flash of Wrong Theme (Respects OS prefers-color-scheme + user preference) -->
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var urlTheme = params.get("theme");
+        var saved = window.localStorage.getItem("na_store_theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var resolved = urlTheme || saved || (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", resolved === "dark" ? "dark" : "light");
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Structured Data (JSON-LD Store + Product Catalog, dynamically synced from store-config.json) -->
+  <script id="store-jsonld" type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Nusantara Atelier",
+    "description": "Small-Batch Specialty Coffee, Hand-Thrown Ceramics & Botanical Teas",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Braga No. 48, Bandung, Jawa Barat 40111",
+      "addressCountry": "ID"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a id="skip-link" class="skip-link" href="#catalog-section">Langsung ke katalog produk</a>
+  <div id="aria-live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Promotional / Store Info Banner -->
+  <div id="announcement-bar" class="announcement-bar" role="region" aria-label="Store announcement">
+    Gratis ongkir Jawa &amp; Bali untuk pesanan di atas Rp350.000 · Kode hemat 10%: ATELIER10
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#top" aria-label="Nusantara Atelier Home">
+        <img class="brand-crest" src="assets/icon.svg" alt="" width="40" height="40">
+        <span>
+          <span id="brand-name" class="brand-name">Nusantara Atelier</span>
+          <span id="brand-tagline-short" class="brand-sub">2024 · Bandung</span>
+        </span>
+      </a>
+
+      <nav class="header-controls" aria-label="Store controls">
+        <label for="lang-switcher" class="sr-only">Language</label>
+        <select id="lang-switcher" class="lang-select" aria-label="Select Language">
+          <option value="id">🇮🇩 Bahasa</option>
+          <option value="en">🇬🇧 English</option>
+          <option value="ko">🇰🇷 한국어</option>
+        </select>
+
+        <button type="button" id="theme-toggle" class="btn btn-icon" aria-label="Toggle Dark/Light Theme">
+          🌙 Mode Gelap
+        </button>
+
+        <button type="button" id="header-cart-btn" class="btn btn-secondary" aria-haspopup="dialog">
+          🛒 <span id="cart-btn-label">Keranjang</span>
+          <span id="header-cart-count" class="cart-trigger-badge">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Optional Day/Night Sequential Ambient Music Bar (Strictly NO Autoplay) -->
+  <aside class="music-bar" aria-label="Background music player">
+    <div class="container music-bar-inner">
+      <div class="music-status">
+        <button type="button" id="music-mode-btn" class="btn btn-compact music-mode-pill" title="Switch Day / Night Playlist">
+          ☀️ Siang (Otomatis)
+        </button>
+        <span id="music-now-playing" class="music-track-title">Musik Latar Mati · Siap: 01 · Seduhan Pagi di Teras Braga</span>
+      </div>
+      <div class="music-actions">
+        <button type="button" id="music-play-btn" class="btn btn-secondary btn-compact" aria-pressed="false">▶ Putar Musik</button>
+        <button type="button" id="music-next-btn" class="btn btn-secondary btn-compact">⏭ Lagu Berikut</button>
+        <button type="button" id="music-chime-btn" class="btn btn-secondary btn-compact" aria-pressed="false">🔕 Efek Klik</button>
+      </div>
+    </div>
+  </aside>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-card">
+          <div>
+            <div id="hero-eyebrow" class="hero-eyebrow">Katalog Resmi · Pesan Langsung Tanpa Akun</div>
+            <h1 id="hero-title" class="hero-title">Kriya Seduh Harian dari Kebun &amp; Studio Lokal</h1>
+            <p id="hero-subtitle" class="hero-subtitle">
+              Pilih varian ukuran, gilingan, atau glasir keramik favorit Anda. Pesanan langsung terformat rapi ke WhatsApp penjual tanpa perlu membuat akun.
+            </p>
+            <div class="hero-cta-row">
+              <a id="cta-explore" href="#catalog-section" class="btn btn-primary">Jelajahi Katalog</a>
+              <a id="cta-featured" href="#featured-section" class="btn btn-secondary">Lihat Koleksi Unggulan</a>
+            </div>
+            <div class="hero-pillars">
+              <div class="pillar-item">
+                <strong id="pillar-1-title">Sangrai &amp; Kriya Segar</strong>
+                <span id="pillar-1-desc">Dibuat dalam batch kecil langsung dari studio Bandung.</span>
+              </div>
+              <div class="pillar-item">
+                <strong id="pillar-2-title">Checkout WhatsApp Instan</strong>
+                <span id="pillar-2-desc">Tanpa login, tanpa kata sandi, format pesanan otomatis.</span>
+              </div>
+              <div class="pillar-item">
+                <strong id="pillar-3-title">Transparan &amp; Jujur</strong>
+                <span id="pillar-3-desc">Harga jelas per varian tanpa ulasan atau angka palsu.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-visual-card">
+              <img src="assets/products/gayo-honey-arabica-1.svg" alt="" width="300" height="300">
+            </div>
+            <div class="hero-visual-card">
+              <img src="assets/products/celadon-ribbed-dripper-1.svg" alt="" width="300" height="300">
+            </div>
+            <div class="hero-visual-card">
+              <img src="assets/products/pandan-oolong-reserve-1.svg" alt="" width="300" height="300">
+            </div>
+            <div class="hero-visual-card">
+              <img src="assets/products/gooseneck-pour-kettle-1.svg" alt="" width="300" height="300">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horizontal Category / Featured Shelf Rail -->
+    <section id="featured-section" class="shelf-section" aria-labelledby="shelf-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="shelf-title" class="section-title">Rak Pilihan &amp; Promo Pekan Ini</h2>
+            <p id="shelf-subtitle" class="section-subtitle">Geser untuk melihat produk unggulan dan penawaran terbatas kami.</p>
+          </div>
+          <div class="shelf-nav">
+            <button type="button" id="shelf-prev" class="btn btn-icon" aria-label="Scroll shelf left">←</button>
+            <button type="button" id="shelf-next" class="btn btn-icon" aria-label="Scroll shelf right">→</button>
+          </div>
+        </div>
+        <div id="featured-rail" class="shelf-rail"></div>
+      </div>
+    </section>
+
+    <!-- Main Search, Category Filter & Sort Catalog -->
+    <section id="catalog-section" class="catalog-section" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="catalog-title" class="section-title">Katalog Lengkap</h2>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <label for="search-input" class="sr-only">Search products</label>
+            <input type="search" id="search-input" class="search-input" placeholder="Cari kopi, keramik, teh, asal daerah... (tekan /)" autocomplete="off">
+            <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden>×</button>
+          </div>
+
+          <div class="sort-row">
+            <label id="sort-label" for="sort-select" style="font-size:0.86rem;font-weight:700">Urutkan</label>
+            <select id="sort-select" class="sort-select">
+              <option id="opt-featured" value="featured">Unggulan</option>
+              <option id="opt-price-asc" value="price-asc">Harga: Rendah ke Tinggi</option>
+              <option id="opt-price-desc" value="price-desc">Harga: Tinggi ke Rendah</option>
+              <option id="opt-newest" value="newest">Terbaru</option>
+              <option id="opt-name-asc" value="name-asc">Nama (A–Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="category-tabs" class="filter-tabs" role="tablist" aria-label="Product categories"></div>
+
+        <div class="catalog-meta">
+          <span id="catalog-count">Menampilkan 8 dari 8 produk</span>
+        </div>
+
+        <div id="product-grid" class="product-grid"></div>
+
+        <div id="catalog-empty" class="empty-state" hidden>
+          <h3 id="empty-title">Produk tidak ditemukan</h3>
+          <p id="empty-desc">Coba kata kunci lain atau hapus filter kategori yang aktif.</p>
+          <button type="button" id="empty-reset-btn" class="btn btn-primary">Reset Pencarian &amp; Filter</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Trustworthy Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 id="footer-story-title" class="footer-heading">Tentang Studio</h3>
+          <p id="footer-story-text" style="color:var(--text-secondary);font-size:0.92rem;margin:0 0 12px">
+            Kopi Spesialti Sangrai Segar, Keramik Kriya Tangan &amp; Teh Botani Nusantara
+          </p>
+          <p style="color:var(--text-muted);font-size:0.83rem;margin:0">
+            100% tanpa pelacak, tanpa cookie, tanpa akun/login. Seluruh aset ilustrasi &amp; musik latar dibuat khusus berlisensi MIT.
+          </p>
+        </div>
+
+        <div>
+          <h3 id="footer-contact-title" class="footer-heading">Kontak &amp; Jam Layanan</h3>
+          <ul class="footer-list">
+            <li id="footer-address">Jl. Braga No. 48, Bandung, Jawa Barat 40111</li>
+            <li id="footer-hours">Senin–Sabtu · 08.00–20.00 WIB</li>
+            <li><a id="footer-wa-link" href="https://wa.me/6281288994510" target="_blank" rel="noopener noreferrer">WhatsApp: +6281288994510</a></li>
+            <li><a id="footer-email-link" href="mailto:hello@nusantara-atelier.example">hello@nusantara-atelier.example</a></li>
+            <li id="footer-ig">Instagram: @nusantara.atelier</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 id="footer-guide-title" class="footer-heading">Kelola Toko Mudah</h3>
+          <p id="footer-guide-desc" style="color:var(--text-secondary);font-size:0.88rem;margin:0 0 12px">
+            Seluruh produk, harga, bahasa, musik, dan nomor WhatsApp diatur dari satu file JSON tunggal (`data/store-config.json`).
+          </p>
+          <button type="button" id="footer-guide-btn" class="btn btn-secondary btn-compact">Panduan Edit Produk (JSON)</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Nusantara Atelier · Released under the MIT License</span>
+        <span>Zero Cookies · Zero External Trackers · Offline-Ready PWA</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Animated Cart Button -->
+  <button type="button" id="floating-cart-fab" class="floating-cart-fab" aria-label="Open shopping cart">
+    <span>🛒 <span id="fab-cart-count">0</span></span>
+    <span>·</span>
+    <span id="fab-cart-total">Rp0</span>
+  </button>
+
+  <!-- Toast Banner -->
+  <div id="toast-banner" class="toast-banner" role="status" aria-live="polite"></div>
+
+  <!-- Product Detail Modal -->
+  <dialog id="product-modal" class="modal-dialog" aria-label="Product details">
+    <div class="modal-close-bar">
+      <strong>Nusantara Atelier</strong>
+      <button type="button" id="product-modal-close" class="btn btn-secondary btn-compact">
+        ✕ <span id="product-modal-close-text">Tutup</span>
+      </button>
+    </div>
+    <div id="product-modal-body"></div>
+  </dialog>
+
+  <!-- Slide-Over Cart & WhatsApp Checkout Drawer -->
+  <dialog id="cart-drawer" class="cart-drawer" aria-labelledby="cart-drawer-title">
+    <div class="cart-layout">
+      <div class="cart-header">
+        <h2 id="cart-drawer-title" class="section-title" style="font-size:1.3rem;margin:0">Keranjang Belanja</h2>
+        <button type="button" id="cart-drawer-close" class="btn btn-secondary btn-compact">
+          ✕ <span id="cart-close-text">Tutup</span>
+        </button>
+      </div>
+      <div id="cart-shipping-meter" class="cart-shipping-meter"></div>
+      <div id="cart-items-list" class="cart-items"></div>
+      <div id="cart-footer-panel" class="cart-footer"></div>
+    </div>
+  </dialog>
+
+  <!-- Non-Programmer JSON Editing Guide Modal -->
+  <dialog id="guide-modal" class="modal-dialog" aria-labelledby="guide-modal-title">
+    <div class="modal-close-bar">
+      <strong id="guide-modal-title">Panduan Pemilik Toko — Edit data/store-config.json</strong>
+      <button type="button" id="guide-modal-close" class="btn btn-secondary btn-compact">✕</button>
+    </div>
+    <div style="padding:24px;font-size:0.93rem;line-height:1.65">
+      <p style="margin-top:0">
+        All store content lives in <strong>one single file</strong>: <code>data/store-config.json</code>. You never need to edit HTML or JavaScript code:
+      </p>
+      <ol style="padding-left:20px;display:grid;gap:10px">
+        <li><strong>Change WhatsApp Number &amp; Store Name:</strong> Update <code>"whatsappNumber": "62812..."</code> (digits only with country code) and <code>"brandName"</code> under <code>"store"</code>.</li>
+        <li><strong>Add or Edit Products:</strong> Duplicate any object inside <code>"products"</code>, change <code>"id"</code>, <code>"sku"</code>, <code>"priceIdr"</code>, <code>"badges"</code> (<code>"new"</code>, <code>"bestseller"</code>, <code>"promo"</code>), and fill in <code>"name"</code> / <code>"description"</code> in <code>id</code>, <code>en</code>, and <code>ko</code>.</li>
+        <li><strong>Configure Variants (Size / Grind / Color):</strong> Add or adjust options inside <code>"variants"</code>; <code>"priceDeltaIdr"</code> automatically adds or subtracts from the base price.</li>
+        <li><strong>Replace Day &amp; Night Background Music:</strong> Place your licensed <code>.mp3</code> / <code>.ogg</code> / <code>.wav</code> tracks inside <code>assets/audio/</code> and list them under <code>"playlists.day"</code> and <code>"playlists.night"</code>.</li>
+      </ol>
+      <p style="margin-bottom:0;color:var(--text-muted)">
+        <em>Tip:</em> If opening <code>index.html</code> directly via <code>file://</code> without a local web server, run <code>python scripts/generate_assets.py</code> after editing <code>store-config.json</code> to sync <code>data/store-config-fallback.js</code>.
+      </p>
+    </div>
+  </dialog>
+
+  <script defer src="data/store-config-fallback.js"></script>
+  <script defer src="js/audio-player.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

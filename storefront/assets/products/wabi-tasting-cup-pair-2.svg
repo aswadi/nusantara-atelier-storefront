@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Flared Aroma Tasting Cups (Set of 2) - Craft Detail">
+  <rect width="600" height="600" rx="32" fill="#3D2C1E"/>
+  <circle cx="300" cy="310" r="190" fill="#B08968" fill-opacity="0.24"/>
+  <circle cx="300" cy="310" r="144" fill="#F2E6DA"/>
+  <circle cx="300" cy="310" r="118" fill="#B08968"/>
+  <circle cx="272" cy="282" r="46" fill="#F2E6DA" fill-opacity="0.22"/>
+  <!-- Concentric pour ripples -->
+  <circle cx="300" cy="310" r="82" fill="none" stroke="#F2E6DA" stroke-opacity="0.45" stroke-width="3"/>
+  <circle cx="300" cy="310" r="48" fill="none" stroke="#F2E6DA" stroke-opacity="0.65" stroke-width="3"/>
+  <path d="M300 72 L300 296" stroke="#F2E6DA" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 0"/>
+  <text x="44" y="64" fill="#F2E6DA" fill-opacity="0.75" font-family="system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="2">NA-CR-202 · EXTRACTION &amp; TEXTURE</text>
+  <text x="300" y="546" text-anchor="middle" fill="#F2E6DA" font-family="Georgia, serif" font-size="22">Flared Aroma Tasting Cups (Set of 2)</text>
+</svg>

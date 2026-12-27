@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Nusantara Atelier Open Graph Banner">
+  <defs>
+    <linearGradient id="ogbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B130F"/>
+      <stop offset="55%" stop-color="#2D1E16"/>
+      <stop offset="100%" stop-color="#172420"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogbg)"/>
+  <circle cx="960" cy="315" r="240" fill="#C86D3B" fill-opacity="0.14"/>
+  <circle cx="960" cy="315" r="165" fill="none" stroke="#E6B980" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="96" y="210" fill="#E6B980" font-family="system-ui, sans-serif" font-size="24" letter-spacing="6" font-weight="600">NUSANTARA ATELIER · BANDUNG</text>
+  <text x="96" y="305" fill="#FAF5EF" font-family="Georgia, serif" font-size="64" font-weight="700">Origin-to-Cup Craft Goods</text>
+  <text x="96" y="375" fill="#D5C7B8" font-family="system-ui, sans-serif" font-size="28">Small-Batch Specialty Coffee · Hand-Thrown Ceramics · Botanical Teas</text>
+  <rect x="96" y="435" width="320" height="58" rx="29" fill="#C86D3B"/>
+  <text x="256" y="472" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="22" font-weight="600">Order Direct via WhatsApp</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Flared Aroma Tasting Cups (Set of 2) - Studio View">
+  <defs>
+    <radialGradient id="g1-wabi-tasting-cup-pair" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2E6DA"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" rx="32" fill="url(#g1-wabi-tasting-cup-pair)"/>
+  <circle cx="300" cy="290" r="210" fill="#B08968" fill-opacity="0.09"/>
+  
+        <!-- Matched pair of flared aroma tasting cups -->
+        <ellipse cx="300" cy="482" rx="175" ry="22" fill="#3D2C1E" fill-opacity="0.16"/>
+        <!-- Left cup -->
+        <path d="M128 248 Q144 375 168 438 L256 438 Q280 375 296 248 Z" fill="#B08968"/>
+        <rect x="176" y="436" width="72" height="18" rx="5" fill="#3D2C1E"/>
+        <ellipse cx="212" cy="248" rx="84" ry="18" fill="#F2E6DA"/>
+        <ellipse cx="212" cy="250" rx="72" ry="12" fill="#C87D4B" fill-opacity="0.55"/>
+        <!-- Right cup -->
+        <path d="M298 268 Q314 392 338 456 L426 456 Q450 392 466 268 Z" fill="#B08968"/>
+        <rect x="346" y="454" width="72" height="18" rx="5" fill="#3D2C1E"/>
+        <ellipse cx="382" cy="268" rx="84" ry="18" fill="#F2E6DA"/>
+        <ellipse cx="382" cy="270" rx="72" ry="12" fill="#C87D4B" fill-opacity="0.55"/>
+        
+  <text x="44" y="62" fill="#3D2C1E" fill-opacity="0.55" font-family="system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="2">NA-CR-202 · STUDIO VIEW</text>
+</svg>

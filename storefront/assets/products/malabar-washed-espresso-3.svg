@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Malabar Classic Washed House Blend - Specifications">
+  <rect width="600" height="600" rx="32" fill="#DDE8D6"/>
+  <rect x="48" y="48" width="504" height="504" rx="24" fill="#FFFFFF" stroke="#5E7A52" stroke-opacity="0.35" stroke-width="2.5"/>
+  <rect x="84" y="92" width="128" height="34" rx="17" fill="#5E7A52"/>
+  <text x="148" y="115" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">NA-CF-103</text>
+  <text x="84" y="178" fill="#1F2A1C" font-family="Georgia, serif" font-size="27" font-weight="700">Malabar Classic Washed House Blend</text>
+  <line x1="84" y1="210" x2="516" y2="210" stroke="#1F2A1C" stroke-opacity="0.14" stroke-width="2"/>
+  <circle cx="106" cy="268" r="10" fill="#5E7A52"/>
+  <text x="132" y="275" fill="#1F2A1C" font-family="system-ui, sans-serif" font-size="21" font-weight="500">Process: Fully Washed</text>
+  <circle cx="106" cy="336" r="10" fill="#5E7A52"/>
+  <text x="132" y="343" fill="#1F2A1C" font-family="system-ui, sans-serif" font-size="21" font-weight="500">Roast: Medium</text>
+  <circle cx="106" cy="404" r="10" fill="#5E7A52"/>
+  <text x="132" y="411" fill="#1F2A1C" font-family="system-ui, sans-serif" font-size="21" font-weight="500">Ideal For: Espresso &amp; Milk</text>
+  <rect x="84" y="462" width="432" height="52" rx="14" fill="#DDE8D6"/>
+  <text x="300" y="494" text-anchor="middle" fill="#1F2A1C" font-family="system-ui, sans-serif" font-size="16" font-weight="600">NUSANTARA ATELIER · QUALITY VERIFIED LOT</text>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "Nusantara Atelier — Specialty Coffee, Ceramics & Botanical Tea",
+  "short_name": "Nusantara Atelier",
+  "description": "Small-batch specialty coffee, hand-thrown stoneware ceramics, and botanical teas with direct WhatsApp checkout.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF6F0",
+  "theme_color": "#B85D2B",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

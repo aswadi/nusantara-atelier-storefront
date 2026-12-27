@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Hand-Thrown Spiral 60° Ceramic Dripper - Studio View">
+  <defs>
+    <radialGradient id="g1-celadon-ribbed-dripper" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCECE5"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" rx="32" fill="url(#g1-celadon-ribbed-dripper)"/>
+  <circle cx="300" cy="290" r="210" fill="#5A8F7B" fill-opacity="0.09"/>
+  
+        <!-- Hand-thrown 60-degree ribbed ceramic cone dripper -->
+        <ellipse cx="300" cy="482" rx="148" ry="22" fill="#1F352D" fill-opacity="0.18"/>
+        <ellipse cx="300" cy="458" rx="124" ry="22" fill="#5A8F7B"/>
+        <ellipse cx="300" cy="452" rx="116" ry="17" fill="#DCECE5" fill-opacity="0.4"/>
+        <!-- Cone body with spiral ribs -->
+        <path d="M158 195 L442 195 L356 446 L244 446 Z" fill="#5A8F7B"/>
+        <path d="M188 198 L262 444 M232 198 L282 444 M278 198 L300 444 M324 198 L318 444 M370 198 L338 444 M410 198 L350 444" stroke="#DCECE5" stroke-opacity="0.38" stroke-width="5" stroke-linecap="round"/>
+        <!-- Side ring handle -->
+        <path d="M416 250 C474 250 472 355 392 365" fill="none" stroke="#5A8F7B" stroke-width="22" stroke-linecap="round"/>
+        <ellipse cx="300" cy="195" rx="142" ry="28" fill="#1F352D"/>
+        <ellipse cx="300" cy="195" rx="128" ry="21" fill="#DCECE5" fill-opacity="0.85"/>
+        
+  <text x="44" y="62" fill="#1F352D" fill-opacity="0.55" font-family="system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="2">NA-CR-201 · STUDIO VIEW</text>
+</svg>

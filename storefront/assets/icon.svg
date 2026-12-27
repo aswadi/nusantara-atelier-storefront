@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Nusantara Atelier Crest">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2B1D16"/>
+      <stop offset="100%" stop-color="#15100D"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E6B980"/>
+      <stop offset="100%" stop-color="#B87A44"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <circle cx="64" cy="64" r="48" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-opacity="0.55"/>
+  <path d="M36 78 C36 56, 52 44, 64 32 C76 44, 92 56, 92 78 C92 92, 79 98, 64 98 C49 98, 36 92, 36 78 Z" fill="none" stroke="url(#gold)" stroke-width="4"/>
+  <path d="M64 36 C64 58, 54 70, 64 94" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="64" cy="24" r="3.5" fill="#E6B980"/>
+</svg>
